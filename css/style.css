@@ -1,0 +1,38 @@
+:root{
+  --aspal:#1c2127; --garis:#f6f4ee; --padel:#0fa89a; --kayu:#c8802f; --kok:#e9e04c; --abu:#5b6570;
+}
+body{font-family:'Work Sans',system-ui,sans-serif;color:var(--aspal);background:#fbfaf6;}
+h1,h2,h3,h4,.navbar-brand{font-family:'Archivo',sans-serif;font-stretch:112%;letter-spacing:-.01em;}
+.navbar{background:var(--aspal);}
+.navbar-brand{color:var(--garis)!important;font-weight:800;}
+.navbar-brand span{color:var(--kok);}
+.nav-link{color:#cdd3d9!important;}
+.nav-link:hover,.nav-link.active{color:#fff!important;}
+.btn-court{background:var(--kok);color:var(--aspal);font-weight:700;border:0;}
+.btn-court:hover{background:#f3ec6e;color:var(--aspal);}
+.btn-line{border:2px solid var(--garis);color:var(--garis);font-weight:600;}
+.btn-line:hover{background:var(--garis);color:var(--aspal);}
+.hero{position:relative;background:var(--aspal);color:var(--garis);padding:96px 0 88px;overflow:hidden;}
+.hero svg.court{position:absolute;right:-60px;top:50%;transform:translateY(-50%);width:min(760px,90%);opacity:.5;}
+.hero .container{position:relative;z-index:1;}
+.hero h1{font-size:clamp(2.2rem,5.5vw,4rem);font-weight:800;line-height:1.05;max-width:14ch;}
+.hero p{max-width:46ch;color:#cdd3d9;font-size:1.1rem;}
+.sport-tabs span{display:inline-block;padding:4px 12px;margin:0 6px 6px 0;border-radius:99px;font-size:.85rem;font-weight:600;}
+.t-basket{background:var(--kayu);color:#fff}.t-padel{background:var(--padel);color:#fff}.t-bad{background:var(--kok);color:var(--aspal)}
+.info-card{display:block;height:100%;background:#fff;border:1px solid #e3e0d6;border-left:6px solid var(--c,var(--aspal));border-radius:6px;padding:22px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s;}
+.info-card:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(28,33,39,.12);color:inherit;}
+.info-card h3{font-size:1.2rem;font-weight:700;}
+.info-card p{color:var(--abu);margin:0 0 10px;}
+.info-card .more{font-weight:600;}
+.section-title{font-weight:800;font-size:1.8rem;}
+.detail-head{background:var(--c,var(--aspal));color:#fff;padding:56px 0;}
+.detail-head h1{font-weight:800;}
+.fact{background:#fff;border:1px solid #e3e0d6;border-radius:6px;padding:16px 18px;}
+.fact b{display:block;font-size:1.15rem;}
+.auth-wrap{min-height:calc(100vh - 56px - 64px);display:flex;align-items:center;padding:40px 0;}
+.auth-card{background:#fff;border:1px solid #e3e0d6;border-radius:8px;padding:32px;box-shadow:0 10px 30px rgba(28,33,39,.08);}
+.court-card{background:#fff;border:1px solid #e3e0d6;border-radius:6px;overflow:hidden;height:100%;}
+.court-card .band{height:8px;background:var(--c);}
+.court-card .body{padding:18px;}
+footer{background:var(--aspal);color:#cdd3d9;text-align:center;padding:20px 12px;font-size:.92rem;}
+:focus-visible{outline:3px solid var(--kok);outline-offset:2px;}
